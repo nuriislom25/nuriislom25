@@ -16,4 +16,4 @@
 - Getting deeper into iOS development
 - Running and securing my own servers
 
-<sub>Most of my work lives in private repos. Want to say hi? Reach me through the Drip website.</sub>
+<sub>Most of my work lives in private repos.</sub>
